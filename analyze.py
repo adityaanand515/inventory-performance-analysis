@@ -1,4 +1,5 @@
 """Reproduce observed inventory metrics and explicit stock-cover diagnostics."""
+# Reads the supplied CSV and writes separate validation summaries; Power BI assets are not modified.
 import argparse
 import csv
 import json
